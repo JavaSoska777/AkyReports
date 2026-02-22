@@ -1,0 +1,56 @@
+database:
+  type: "sqlite"
+  file: "plugins/AkyReports/database.db"
+
+settings:
+  report-cooldown: 60
+  max-active-reports: 3
+  allow-report-staff: false
+  auto-assign: false
+  notify-ingame: true
+
+reasons:
+  cheating:
+    name: "&cЧитерство"
+    description: "Использование запрещенных модификаций"
+  grief:
+    name: "&6Гриферство"
+    description: "Порча построек, воровство"
+  chat:
+    name: "&eОскорбления в чате"
+    description: "Мат, оскорбления, токсичность"
+  spam:
+    name: "&7Спам"
+    description: "Флуд, повторяющиеся сообщения"
+  advertise:
+    name: "&dРеклама"
+    description: "Реклама других серверов"
+  other:
+    name: "&fДругое"
+    description: "Напишите причину в жалобе"
+
+messages:
+  prefix: "&8[&6AkyReports&8] &r"
+  no-permission: "&cУ вас нет прав для выполнения этой команды!"
+  report-success: "&aЖалоба на игрока &e%player% &aуспешно создана. Номер: &e#%id%"
+  report-cooldown: "&cПодождите еще &e%time% &cсекунд перед подачей новой жалобы"
+  report-limit: "&cУ вас слишком много активных жалоб"
+  report-not-found: "&cЖалоба с номером #%id% не найдена"
+  report-taken: "&aВы взяли жалобу #%id% в работу"
+  report-resolved: "&aЖалоба #%id% отмечена как решенная"
+  report-rejected: "&aЖалоба #%id% отклонена"
+  new-report-notify: "&eНовая жалоба #%id% от &f%player% &eна &f%accused%"
+  status-updated: "&aСтатус вашей жалобы #%id% обновлен: &e%status%"
+  player-not-found: "&cИгрок не найден или не в сети"
+  cannot-report-self: "&cВы не можете подать жалобу на самого себя"
+  cannot-report-staff: "&cВы не можете жаловаться на персонал сервера"
+  report-already-exists: "&cВы уже подали активную жалобу на этого игрока"
+  gui-title: "&6Управление жалобами"
+  gui-no-reports: "&cНет активных жалоб"
+  gui-next-page: "&eСледующая страница →"
+  gui-prev-page: "← Предыдущая страница"
+  gui-back: "&c← Назад"
+  gui-take: "&aВзять в работу"
+  gui-resolve: "&2Решить жалобу"
+  gui-reject: "&4Отклонить жалобу"
+  gui-info: "&bПодробная информация"

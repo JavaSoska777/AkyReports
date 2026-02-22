@@ -1,0 +1,54 @@
+name: AkyReports
+version: '${project.version}'
+main: ru.akydev.akyreports.AkyReports
+author: AkyDev
+description: Система жалоб для Minecraft серверов
+website: https://akydev.ru
+
+api-version: 1.16
+softdepend: [PlaceholderAPI, AdvancedBan, LiteBans]
+
+commands:
+  report:
+    description: "Подать жалобу на игрока"
+    usage: "/report <игрок> <причина>"
+    aliases: [rep, жалоба, репорт]
+    permission: akyreports.use
+  reports:
+    description: "Управление жалобами для модераторов"
+    usage: "/reports [reload]"
+    aliases: [reportsadmin, akyreports]
+    permission: akyreports.mod
+  reportsadmin:
+    description: "Управление жалобами для модераторов"
+    usage: "/reports | /reports take <id> | /reports resolve <id> [комментарий] | /reports reject <id> [причина] | /reports history [игрок] | /reports info <id> | /reports notify"
+    permission: akyreports.mod
+
+permissions:
+  akyreports.use:
+    description: Подача жалоб
+    default: true
+  akyreports.history:
+    description: Просмотр истории своих жалоб
+    default: true
+  akyreports.cancel:
+    description: Отмена своих жалоб
+    default: true
+  akyreports.mod:
+    description: Базовый доступ модератора
+    default: op
+  akyreports.mod.take:
+    description: Брать жалобы в работу
+    default: op
+  akyreports.mod.resolve:
+    description: Решать жалобы
+    default: op
+  akyreports.mod.reject:
+    description: Отклонять жалобы
+    default: op
+  akyreports.mod.history:
+    description: Просмотр всей истории жалоб
+    default: op
+  akyreports.admin:
+    description: Административный доступ
+    default: op
